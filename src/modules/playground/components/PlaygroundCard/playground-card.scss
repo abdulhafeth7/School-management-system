@@ -1,0 +1,45 @@
+.playground-card {
+  width: 280px;
+
+  background: var(--color-surface);
+
+  border: 1px solid var(--color-border);
+
+  border-radius: var(--radius-lg);
+
+  overflow: hidden;
+
+  transition: all var(--transition-normal);
+}
+
+.playground-card:hover {
+  transform: translateY(-4px);
+
+  box-shadow: var(--shadow-lg);
+}
+
+.playground-card__header {
+  padding: var(--space-4);
+
+  border-bottom: 1px solid var(--color-border);
+
+  background: var(--color-surface-secondary);
+}
+
+.playground-card__header h3 {
+  margin: 0;
+
+  font-size: var(--font-size-md);
+
+  font-weight: var(--font-weight-semibold);
+}
+
+.playground-card__body {
+  padding: var(--space-6);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  min-height: 120px;
+}
